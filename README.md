@@ -2,11 +2,17 @@
 
 **A multi-branch web app (PWA) that follows every trip from booking to return: documents, checks, vouchers, passports, insurance and airline check-in for each leg, with reminders and push notifications sent to the right person.**
 
-Built by [Nicholas Thaylor](https://www.linkedin.com/in/[PREENCHER]) · React 19 · Java 21 · Spring Boot · PostgreSQL
+Built by [Nicholas Thaylor](https://github.com/NiikeBR) · React 19 · Java 21 · Spring Boot · PostgreSQL
 
 > This is a case study. The source code is private because it is an internal tool. Happy to walk through it in a call.
 
-![Dashboard](docs/dashboard.png) <!-- [PREENCHER] captura do ambiente de demonstração, só com dados fictícios -->
+![Daily reminders dashboard](docs/dashboard.png)
+
+| Operations view (desktop) | Booking detail (mobile) |
+|---|---|
+| ![Operations view](docs/operations.png) | ![Booking detail on mobile](docs/mobile-detail.png) |
+
+<sub>Screenshots from the app's end-to-end test environment: every name, booking and number on screen is fictitious, and the client's brand name was removed.</sub>
 
 ---
 
@@ -95,7 +101,7 @@ I built this with AI agents working as an engineering team: I own the architectu
 - ✅ Load-tested, demo environment, deployment kit
 - ⏳ Rollout plan for the agency network
 
-**Results:** [PREENCHER — ex.: quantas lojas e agentes usam, reservas acompanhadas, check-ins que deixaram de ser perdidos. Só números medidos.]
+**Results so far:** the system is in its pilot phase, so there are no usage numbers to publish yet. What is measured today is engineering: 100 concurrent users for 5 minutes (11,202 requests) with zero errors, p95 cut from 421 ms to 188 ms by tuning the connection pool, and a test that tries every API route as a user from another branch. Real usage numbers will be added here once the rollout produces them.
 
 ## Tech stack
 
@@ -105,4 +111,4 @@ I built this with AI agents working as an engineering team: I own the architectu
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/[PREENCHER]) · [nntecnologia.com](https://nntecnologia.com)
+[GitHub](https://github.com/NiikeBR) · [nntecnologia.com](https://nntecnologia.com)
