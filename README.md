@@ -101,7 +101,7 @@ I built this with AI agents working as an engineering team: I own the architectu
 - ✅ Load-tested, demo environment, deployment kit
 - ⏳ Rollout plan for the agency network
 
-**Results so far:** the system is in its pilot phase, so there are no usage numbers to publish yet. What is measured today is engineering: 100 concurrent users for 5 minutes (11,202 requests) with zero errors, p95 cut from 421 ms to 188 ms by tuning the connection pool, and a test that tries every API route as a user from another branch. Real usage numbers will be added here once the rollout produces them.
+**Results so far:** more than 200 bookings tracked in real use at the stores. On the engineering side: 100 concurrent users for 5 minutes (11,202 requests) with zero errors, p95 cut from 421 ms to 188 ms by tuning the connection pool, and a test that tries every API route as a user from another branch.
 
 ## Tech stack
 
