@@ -2,7 +2,7 @@
 
 **A multi-branch web app (PWA) that follows every trip from booking to return: documents, checks, vouchers, passports, insurance and airline check-in for each leg, with reminders and push notifications sent to the right person.**
 
-Built by [Nicholas Thaylor](https://github.com/NiikeBR) · React 19 · Java 21 · Spring Boot · PostgreSQL
+Built by [Nicholas Thaylor](https://www.linkedin.com/in/nicholas-thaylor/) · React 19 · Java 21 · Spring Boot · PostgreSQL
 
 > This is a case study. The source code is private because it is an internal tool. Happy to walk through it in a call.
 
@@ -111,4 +111,4 @@ I built this with AI agents working as an engineering team: I own the architectu
 
 ---
 
-[GitHub](https://github.com/NiikeBR) · [nntecnologia.com](https://nntecnologia.com)
+[LinkedIn](https://www.linkedin.com/in/nicholas-thaylor/) · [nntecnologia.com](https://nntecnologia.com)
